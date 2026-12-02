@@ -1,0 +1,20 @@
+{
+  "name": "pygit2",
+  "package": "pygit2",
+  "version": "1.0.0",
+  "title": "مكتبة pygit2 — جيت عبر libgit2 للغة APL",
+  "description": "جيت عبر libgit2. كلمات عربية للغة APL تلف حزمة pygit2.",
+  "entry": "pygit2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pygit2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pygit2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pygit2"
+}
