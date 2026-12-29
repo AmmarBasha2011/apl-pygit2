@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pygit2 للغة APL
 
 جيت عبر libgit2. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pygit2`.
